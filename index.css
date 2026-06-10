@@ -76,6 +76,18 @@ ul {
 
 .header{
     background: #F5F7FA;
+    animation: header-anim 2s;
+}
+
+@keyframes header-anim {
+    0% {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 .nav__list {
@@ -139,6 +151,37 @@ ul {
     padding: 80px 0;
 }
 
+@keyframes fadeInLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-50px); 
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0); 
+    }
+}
+
+@keyframes fadeInRight {
+    0% {
+        opacity: 0;
+        transform: translateX(50px); 
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0); 
+    }
+}
+
+.lessons__wrapper {
+    max-width: 500px;
+    animation: fadeInLeft 1s ease-out forwards;
+}
+
+.lessons__amg {
+    animation: fadeInRight 1s ease-out forwards;
+}
+
 .lessons__box {
     display: flex;
     align-items: center;
@@ -172,6 +215,45 @@ ul {
     padding: 40px 0;
 }
 
+@keyframes fadeInDown {
+    0% { opacity: 0; transform: translateY(-30px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInLeft {
+    0% { opacity: 0; transform: translateX(-50px); }
+    100% { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeInRight {
+    0% { opacity: 0; transform: translateX(50px); }
+    100% { opacity: 1; transform: translateX(0); }
+}
+
+.clients__information {
+    animation: fadeInDown 0.8s ease-out forwards;
+}
+
+.clients__img img {
+    opacity: 0; 
+}
+
+.clients__img img:nth-child(odd) {
+    animation: fadeInLeft 0.6s ease-out forwards;
+}
+
+.clients__img img:nth-child(even) {
+    animation: fadeInRight 0.6s ease-out forwards;
+}
+
+.clients__img img:nth-child(1) { animation-delay: 0.2s; }
+.clients__img img:nth-child(2) { animation-delay: 0.3s; }
+.clients__img img:nth-child(3) { animation-delay: 0.4s; }
+.clients__img img:nth-child(4) { animation-delay: 0.5s; }
+.clients__img img:nth-child(5) { animation-delay: 0.6s; }
+.clients__img img:nth-child(6) { animation-delay: 0.7s; }
+.clients__img img:nth-child(7) { animation-delay: 0.8s; }
+
 .clients__information {
     display: flex;
     margin: 40px 0;
@@ -202,6 +284,33 @@ ul {
 .manage {
     padding-top: 80px; 
     padding-bottom: 80px;
+}
+
+@keyframes fadeInDown {
+    0% { opacity: 0; transform: translateY(-30px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(40px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+.manage__title,
+.manage__membership, 
+.manage__national, 
+.manage__clubs {
+    opacity: 0;
+}
+
+.manage__title {
+    animation: fadeInDown 0.8s ease-out forwards;
+}
+
+.manage__membership,
+ .manage__national,
+ .manage__clubs {
+    animation: fadeInUp 0.6s ease-out 0.2s forwards;
 }
 
 .manage__box {
@@ -249,10 +358,47 @@ ul {
     margin-bottom: 32px;   
 }
 
+@keyframes fadeInLeft {
+    0% { opacity: 0; transform: translateX(-50px); }
+    100% { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeInRight {
+    0% { opacity: 0; transform: translateX(50px); }
+    100% { opacity: 1; transform: translateX(0); }
+}
+
+.work__img, 
+.work__information {
+    opacity: 0;
+}
+
+.work__img {
+    animation: fadeInLeft 0.8s ease-out forwards;
+}
+
+.work__information {
+    animation: fadeInRight 0.8s ease-out 0.2s forwards;
+}
+
 .helping {
     background-color: #F5F7FA; 
     padding: 64px 0;
 }
+
+.helping__title {
+    opacity: 0;
+    animation: fadeInLeft 0.8s ease-out forwards;
+}
+
+.stat-item {
+    opacity: 0;
+}
+
+.stat-item:nth-child(1) { animation: fadeInRight 0.6s ease-out 0.2s forwards; }
+.stat-item:nth-child(2) { animation: fadeInRight 0.6s ease-out 0.3s forwards; }
+.stat-item:nth-child(3) { animation: fadeInRight 0.6s ease-out 0.4s forwards; }
+.stat-item:nth-child(4) { animation: fadeInRight 0.6s ease-out 0.5s forwards; }
 
 .helping__box {
     display: flex;
@@ -306,6 +452,16 @@ ul {
     margin-bottom: 32px;   
 }
 
+.design__img {
+    opacity: 0;
+    animation: fadeInLeft 0.8s ease-out forwards;
+}
+
+.design__information {
+    opacity: 0;
+    animation: fadeInRight 0.8s ease-out 0.2s forwards;
+}
+
 .smith{
     background-color: #F5F7FA;
     padding: 50px 0;
@@ -348,6 +504,26 @@ ul {
     background-color: #F5F7FA;
 }
 
+@keyframes fadeInScale {
+    0% { opacity: 0; transform: scale(0.9); }
+    100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+.pell__box h1 {
+    opacity: 0;
+    animation: fadeInScale 0.8s ease-out forwards;
+}
+
+.pell__button {
+    opacity: 0;
+    animation: fadeInUp 0.6s ease-out 0.4s forwards;
+}
+
 .pell__box {
     display: flex;
     flex-direction: column; 
@@ -379,6 +555,29 @@ ul {
     margin-bottom: 154px;
     padding: 0 20px; 
 }
+
+@keyframes fadeInDown {
+    0% { opacity: 0; transform: translateY(-30px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(40px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+.marketing .title {
+    opacity: 0;
+    animation: fadeInDown 0.8s ease-out forwards;
+}
+
+.marketing .card {
+    opacity: 0;
+}
+
+.marketing .card:nth-child(1) { animation: fadeInUp 0.6s ease-out 0.2s forwards; }
+.marketing .card:nth-child(2) { animation: fadeInUp 0.6s ease-out 0.4s forwards; }
+.marketing .card:nth-child(3) { animation: fadeInUp 0.6s ease-out 0.6s forwards; }
 
 .title {
     text-align: center;
@@ -435,6 +634,25 @@ ul {
     background-color: #263238;
     padding: 64px 0;
 }
+
+@keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+.footer__brand-col {
+    opacity: 0;
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+.footer__links-col, 
+.footer__subscribe-col {
+    opacity: 0;
+}
+
+.footer__links-col:nth-child(1) { animation: fadeIn 0.6s ease-out 0.2s forwards; }
+.footer__links-col:nth-child(2) { animation: fadeIn 0.6s ease-out 0.4s forwards; }
+.footer__subscribe-col { animation: fadeIn 0.6s ease-out 0.6s forwards; }
 
 .footer__box {
     display: flex;
